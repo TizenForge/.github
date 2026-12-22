@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work as the documentation says.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Remove personal data, for example IP addresses or account names, before you send it.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `tizenforge setup`.
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: tv
+    attributes:
+      label: TV model and software version
+      description: Settings → Support → About This TV.
+      placeholder: Samsung QE55S90C, Tizen 7.0, T-PTMCDEUC-2000.2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: TizenForge version
+      description: The output of `tizenforge --version`.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report file
+      description: Run `tizenforge report` and attach the file that it writes. The report removes the TV address and the TV ID.

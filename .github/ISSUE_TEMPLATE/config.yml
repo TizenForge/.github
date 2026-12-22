@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Set up your TV
+    url: https://tizenforge.github.io/setup.html
+    about: Read the setup guide before you report a problem with the setup.
