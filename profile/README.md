@@ -9,8 +9,10 @@ To start, read [Set up your TV](https://tizenforge.github.io/setup.html). It ins
 | [platform](https://github.com/TizenForge/platform) | Rust crates and templates for native TV apps |
 | [launcher](https://github.com/TizenForge/launcher) | A Home app for your apps, live TV and the HDMI inputs |
 | [system](https://github.com/TizenForge/system) | Startup, which opens the Home app that you chose, and the background service for the Android app installs, the DRM modules, the clock and the Home key |
+| [root](https://github.com/TizenForge/root) | Gives TizenForge apps root access that stays after a restart |
 | [firewall](https://github.com/TizenForge/firewall) | Controls which TV apps can connect to the internet |
 | [sshd](https://github.com/TizenForge/sshd) | An SSH server for your TV, with SFTP, Python 3 with pip, and strace |
+| [sdb](https://github.com/TizenForge/sdb) | The client for the developer connection (SDB) of the TV |
 | [addons](https://github.com/TizenForge/addons) | Optional features: HDMI Passthrough and USB Ethernet |
 | [android-translation-layer](https://github.com/TizenForge/android-translation-layer) | Runs Android TV apps on the TV, as Tizen packages |
 | [apk-wrapper](https://github.com/TizenForge/apk-wrapper) | Makes a signed Tizen package from an Android APK |
