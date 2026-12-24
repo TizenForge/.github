@@ -2,6 +2,8 @@ TizenForge makes open-source apps and tools for Samsung TVs with Tizen. The refe
 
 To start, read [Set up your TV](https://tizenforge.github.io/setup.html). It installs TizenForge on your TV with one command: `tizenforge setup`.
 
+For questions and help, join the [TizenForge Discord server](https://discord.gg/9puTnDfnQv). To report a problem, [open an issue](https://github.com/TizenForge/tizenforge/issues).
+
 | Repository | Content |
 |---|---|
 | [tizenforge](https://github.com/TizenForge/tizenforge) | Sets up the TV, and builds, installs and starts apps from a Linux PC |
